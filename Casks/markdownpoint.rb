@@ -1,6 +1,6 @@
 cask "markdownpoint" do
-  version "1.0.1"
-  sha256 "f68cd82e7f86a3aa68433e5919c99b6ef78c9373e5d115151be46d46195dbf6b"
+  version "1.0.2"
+  sha256 "dd80d931d829e73e5969b32429a834f787d64eb947bdbe0a6e8a2f2820fd08ea"
 
   url "https://markdownpoint.com/download/MarkdownPoint-#{version}.dmg"
   name "MarkdownPoint"
