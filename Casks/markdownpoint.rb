@@ -2,9 +2,9 @@ cask "markdownpoint" do
   url_end = on_system_conditional macos: ".dmg", linux: "-linux-x86_64.AppImage"
   pointer = on_system_conditional macos: "latest-mac.yml", linux: "latest-linux.yml"
 
-  version "1.1.0"
-  sha256 arm:          "369df26db79299d0531d4ea74c9184cd3efe34e614efefa6eb38ae1e5ab9c11b",
-         x86_64_linux: "92d45eb177c939f358c7f2f2cd83ad93495829672272f180a5b08772d968053c"
+  version "1.1.1"
+  sha256 arm:          "c00d5e5922820e0306970d5894b5a352358461a1f392fbc905c880fc3d110edd",
+         x86_64_linux: "ec3cca73e4af4fabf189dd41b706f18ecb57e18de920bb8db2d147546fd22a95"
 
   on_macos do
     depends_on arch: :arm64
